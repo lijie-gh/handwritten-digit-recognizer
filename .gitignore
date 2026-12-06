@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 数据与训练产物（体积大，训练时自动下载/生成）
+data/
+.build/
+*.spec
+
+# 打包中间产物
+dist/
+build/
+
+# 本地设置
+settings.json
+.tools/

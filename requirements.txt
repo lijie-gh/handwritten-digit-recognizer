@@ -1,0 +1,10 @@
+# 运行（GUI + ONNX 推理）
+numpy>=1.24
+Pillow>=9.0
+onnxruntime>=1.16
+
+# 训练（可选）
+torch>=2.0
+
+# 导出 ONNX（可选）
+onnx>=1.14
