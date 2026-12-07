@@ -7,6 +7,8 @@
 - **识别**：5 个 CNN 集成，MNIST 测试集 **99.72%**，模拟画板（旋转/缩放/错切/抖动/粗细变化）**99.66%**
 - **轻量**：单个模型 0.68 M 参数，ONNX CPU 推理约 4 ms
 
+> 仓库地址：**[lijie-gh/handwritten-digit-recognizer](https://github.com/lijie-gh/handwritten-digit-recognizer)**
+
 ![主界面](docs/main-zh.png)
 ![English UI](docs/main-en.png)
 
@@ -14,8 +16,9 @@
 
 ### 方式一：直接运行（推荐）
 
-1. 下载/克隆仓库后进入 `发布/`（或从 Releases 下载这两个文件），保持在同一个文件夹
-2. 双击 `手写数字识别.exe`
+1. 克隆仓库：`git clone https://github.com/lijie-gh/handwritten-digit-recognizer.git`
+2. 进入 `发布/`（或从 Releases 下载这两个文件），保持在同一个文件夹
+3. 双击 `手写数字识别.exe`
 
 首次启动会把运行时解压到 `%LOCALAPPDATA%\HandDigit`（约 10–15 秒，有进度窗口），之后启动约 3–4 秒。
 
@@ -119,6 +122,10 @@ pwsh tools/build_exe.ps1
 - 只支持单个数字（0–9），不分割多位数字
 - 写得过于潦草、或数字比例严重失调时仍可能认错，此时看第二候选更可靠
 - 仅针对 MNIST 风格（黑底白字、居中）；拍照/扫描的纸张数字需要先二值化并反色
+
+## 作者
+
+lijie-gh · GitHub：[lijie-gh/handwritten-digit-recognizer](https://github.com/lijie-gh/handwritten-digit-recognizer)
 
 ## License
 
