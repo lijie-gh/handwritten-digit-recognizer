@@ -8,8 +8,6 @@ A single-window Windows utility: draw a digit (0–9) on a 32×32 canvas, and a 
 - **识别**：5 个 CNN 集成，MNIST 测试集 **99.72%**，模拟画板（旋转/缩放/错切/抖动/粗细变化）**99.66%**<br>**Accurate**: 5-CNN ensemble, **99.72%** on the MNIST test set and **99.66%** on a simulated canvas (rotation / scale / shear / jitter / stroke width).
 - **轻量**：单个模型 0.68 M 参数，ONNX CPU 推理约 4 ms<br>**Lightweight**: 0.68 M parameters per model, ~4 ms ONNX CPU inference.
 
-> 仓库地址 / Repository：**[lijie-gh/handwritten-digit-recognizer](https://github.com/lijie-gh/handwritten-digit-recognizer)**
-
 ![主界面 / Chinese UI](docs/main-zh.png)
 ![English UI](docs/main-en.png)
 
