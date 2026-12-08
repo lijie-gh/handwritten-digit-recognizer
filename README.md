@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # 手写数字识别 · Handwritten Digit Recognizer
 
 一个 Windows 单窗口小工具：鼠标在 32×32 手写板上写 0–9，CNN 集成模型实时识别。
@@ -8,6 +10,8 @@
 - **轻量**：单个模型 0.68 M 参数，ONNX CPU 推理约 4 ms
 
 > 仓库地址：**[lijie-gh/handwritten-digit-recognizer](https://github.com/lijie-gh/handwritten-digit-recognizer)**
+
+**English**: A single-window Windows app that recognizes handwritten digits (0–9) in real time with a 5-model CNN ensemble — **99.72%** on MNIST. Full English documentation: [README.en.md](README.en.md).
 
 ![主界面](docs/main-zh.png)
 ![English UI](docs/main-en.png)
