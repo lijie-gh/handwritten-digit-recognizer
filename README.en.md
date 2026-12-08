@@ -2,7 +2,9 @@
 
 # Handwritten Digit Recognizer
 
-A single-window Windows utility: draw a digit (0–9) with the mouse on a 32×32 canvas, and a CNN ensemble recognizes it in real time.
+一个 Windows 单窗口小工具：鼠标在 32×32 手写板上写 0–9，CNN 集成模型实时识别。
+<br>
+A single-window Windows utility: draw a digit (0–9) on a 32×32 canvas, and a CNN ensemble recognizes it in real time.
 
 - **Ready to run**: `发布/` contains just two files — `手写数字识别.exe` + `model.onnx`. Double-click, no Python required.
 - **Single window**: Win11 light-gray theme, no console; switchable Chinese / English UI.
